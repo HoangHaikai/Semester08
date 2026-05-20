@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Semester08\\PRN232\\Asignment01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\entities\\projectmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\entities\\projectmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\entities\\enums\\projectstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\entities\\enums\\projectstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|d:\\semester08\\prn232\\asignment01\\capstonediagramsystem.api\\entities\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CADAF94-A4CD-475E-9BA3-51B85619DC3F}|CapstoneDiagramSystem.Api\\CapstoneDiagramSystem.Api.csproj|solutionrelative:capstonediagramsystem.api\\entities\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Services\\JwtService.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Services\\JwtService.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:11:31.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Helpers\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Helpers\\JwtSettings.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Helpers\\JwtSettings.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Helpers\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:10:11.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Program.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Program.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Program.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:48:51.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwDYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:17:17.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\DTOs\\Auth\\AuthResponse.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\DTOs\\Auth\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:08:18.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\DTOs\\Auth\\LoginRequest.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\DTOs\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:07:59.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\DTOs\\Auth\\RegisterRequest.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\DTOs\\Auth\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:07:28.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\appsettings.json",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\appsettings.json",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T09:02:01.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Entities\\User.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\User.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Entities\\User.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:43:51.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Project.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\Project.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Entities\\Project.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\Project.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Entities\\Project.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:43:46.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProjectMember.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\ProjectMember.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Entities\\ProjectMember.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\ProjectMember.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Entities\\ProjectMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:43:50.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Entities\\Enums\\UserRole.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\Enums\\UserRole.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Entities\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:43:43.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProjectStatus.cs",
+              "DocumentMoniker": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\Enums\\ProjectStatus.cs",
+              "RelativeDocumentMoniker": "CapstoneDiagramSystem.Api\\Entities\\Enums\\ProjectStatus.cs",
+              "ToolTip": "D:\\Semester08\\PRN232\\Asignment01\\CapstoneDiagramSystem.Api\\Entities\\Enums\\ProjectStatus.cs",
+              "RelativeToolTip": "CapstoneDiagramSystem.Api\\Entities\\Enums\\ProjectStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:43:39.057Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
